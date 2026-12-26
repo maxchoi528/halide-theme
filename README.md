@@ -5,13 +5,13 @@
 **An analog film and floating island theme for Obsidian.**  
 Softly detached rounded panes, luminous Nordic daylight, coastal slate-teal dark surfaces, and airy humanist typography.
 
-[![Version](https://img.shields.io/badge/version-1.0.0-1d697a?style=flat-square)](https://github.com/maxchoi528/halide-theme/releases/tag/1.0.0)
+[![Version](https://img.shields.io/badge/version-1.1.0-1d697a?style=flat-square)](https://github.com/maxchoi528/halide-theme/releases/tag/1.1.0)
 [![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-17232b?style=flat-square)](https://obsidian.md/)
 [![Modes](https://img.shields.io/badge/modes-Light%20%26%20Dark-2c7056?style=flat-square)](#presets)
 [![Style Settings](https://img.shields.io/badge/Style%20Settings-11%20controls-2f5c94?style=flat-square)](#customization)
 [![License](https://img.shields.io/badge/license-MIT-3d4b58?style=flat-square)](LICENSE)
 
-[Preview](#preview) · [Presets](#presets) · [Installation](#installation) · [Customization](#customization) · [Plugins](#plugin-compatibility) · [Accessibility](#accessibility)
+[Preview](#preview) | [Presets](#presets) | [Installation](#installation) | [Customization](#customization) | [Plugins](#plugin-compatibility) | [Accessibility](#accessibility)
 
 <br>
 
@@ -26,7 +26,7 @@ Softly detached rounded panes, luminous Nordic daylight, coastal slate-teal dark
 - **Floating Detached Island Panes** — Sidebar and editor float as softly rounded `14px` cards over a tinted workspace frame (toggleable back to flush anytime).
 - **Coastal Slate-Teal Dark Mode** — Calm filmic night tones instead of harsh black or muddy brown, paired with frosted-glass overlays (`backdrop-filter: blur(18px)`).
 - **5 Analog Film Stocks** — `Coastal`, `Portra`, `Cinestill`, `Ektar`, and `Nordic` — crafted for daily journaling, students, and visual PKM vaults.
-- **Airy Pill Geometry & Pure CSS** — `999px` pill nav items, soft circular checkboxes with conic progress fill, **52/52** Obsidian core tokens, `25.2 KB`, `0` `!important`, `0` external URLs, and full CJK fallbacks in CSS.
+- **Calm Rounded Geometry & Pure CSS** — Rounded-square sidebar rows and task checkboxes (`6px`/`9px`, reserving pills for `#tags`), clean underlined wrapping links, **52/52** Obsidian core tokens, `25.4 KB`, `0` `!important`, `0` external URLs, and full CJK fallbacks in CSS.
 
 ---
 
@@ -77,7 +77,7 @@ Checkboxes: `[ ]` `[x]` `[!]` `[?]` `[/]` `[-]` `[*]`.
 
 ## Plugin Compatibility
 
-Style Settings · Dataview · Obsidian Bases · Kanban · Calendar · Canvas · Graph.
+Style Settings, Dataview, Obsidian Bases, Kanban, Calendar, Canvas, Graph.
 
 ---
 
